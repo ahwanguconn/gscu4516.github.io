@@ -1,11 +1,15 @@
 # Amber Hwang
 Green Brook, NJ 08812
-(908) 331-5811
+(908) 331-****
 amber.hwang@uconn.edu
 linkedin.com/in/amber-hwang-319652287
-!(C:\Users\amber\Downloads\Amber Hwang Headshot.jpg)
+!(Profilephoto.jpg)
 # Summary
-Interdisciplinary environmental researcher with pursuing dualexperience in GIS, spatial analysis, climate resilience, and environmental justice. Skilled in ArcGIS Pro, data visualization, and environmental research, with a background in translating spatial data into accessible, community-centered resources. Combines technical GIS capabilities with research, communication, and environmental humanities perspectives.
+Interdisciplinary environmental researcher pursuing dual degrees in Environmental Studies and English with a minor in Geographic Information Science. Experience in GIS, data visualization, and environmental justice, with a background in translating spatial data into accessible, community-centered resources. Combines technical GIS capabilities with environmental humanities perspectives.
+# Education
+University of Connecticut | GPA: **/4.0					                                                               Storrs, CT        
+Bachelor of Arts in Environmental Studies & English	| Minor: Geographic Information Science						           May 2027	
+
 # Work Experience
 ## UConn Department of Geography, Sustainability, Community, and Urban Studies (Storrs, CT)
 **Research Assistant  (Student Research Trainee)** (January 2026 - Present)
