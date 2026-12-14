@@ -2,7 +2,7 @@
 <img src="Profile_Photo.jpg" width="140" align="right" />
 
 Green Brook, NJ 08812  
-(908) 331-****  
+(908) *** - ****  
 amber.hwang@uconn.edu  
 [Linkedin Profile](linkedin.com/in/amber-hwang-319652287)  
 
