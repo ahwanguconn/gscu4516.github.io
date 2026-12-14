@@ -3,12 +3,12 @@ Green Brook, NJ 08812
 (908) 331-****
 amber.hwang@uconn.edu
 linkedin.com/in/amber-hwang-319652287
-!(Profilephoto.jpg)
+![Profile Photo](Profilephoto.jpg)
 # Summary
 Interdisciplinary environmental researcher pursuing dual degrees in Environmental Studies and English with a minor in Geographic Information Science. Experience in GIS, data visualization, and environmental justice, with a background in translating spatial data into accessible, community-centered resources. Combines technical GIS capabilities with environmental humanities perspectives.
 # Education
-University of Connecticut | GPA: **/4.0					                                                               Storrs, CT        
-Bachelor of Arts in Environmental Studies & English	| Minor: Geographic Information Science						           May 2027	
+University of Connecticut, Storrs, CT | GPA: **/4.0	| May 2027        
+Bachelor of Arts in Environmental Studies & English	| Minor: Geographic Information Science
 
 # Work Experience
 ## UConn Department of Geography, Sustainability, Community, and Urban Studies (Storrs, CT)
@@ -29,6 +29,17 @@ _[UConn NRCA]: UConn Extension program that provides natural resource science & 
 
 - Guided Hartford high schoolers in environmental storytelling projects that addressed community socio-environmental challenges, empowering historically underrepresented populations in environmental action
 - Provided support in environmental research, geospatial mapping, and digital media, connecting students with community partners in Hartford while helping them craft compelling environmental narratives through **ArcGIS StoryMaps**, culminating in an Environmental Changemakers Showcase at the Connecticut Science Center
+
+# Skills
+* Technology: GIS, Excel, Typeform, Canva
+* Languages: English, Mandarin, Spanish, Arabic
+
+# Awards
+* Global Citizenship Scholarship, UConn Experiential Global Learning
+* Leadership Scholarship, UConn Honors Program
+* Environmental Studies Program Scholarship, UConn Department of Environmental Studies
+
+
 
 >"Climate justice cannot exist without human rights, Indigenous rights, meaningful participation, and accountability for those most responsible for the destruction of our planet."
 
