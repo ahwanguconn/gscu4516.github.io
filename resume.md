@@ -7,11 +7,12 @@ amber.hwang@uconn.edu
 [Linkedin Profile](https://linkedin.com/in/amber-hwang-319652287)
 
 # Summary
-Interdisciplinary environmental researcher pursuing dual degrees in Environmental Studies and English with a minor in Geographic Information Science. Experience in GIS, data visualization, and environmental justice, with a background in translating spatial data into accessible, community-centered resources. Combines technical GIS capabilities with environmental humanities perspectives.
+Interdisciplinary environmental researcher pursuing dual degrees in Environmental Studies and English with a minor in Geographic Information Science. Experience in GIS, data visualization, and environmental justice, with a background in translating spatial data into community-centered resources. Combines technical GIS capabilities with environmental humanities perspectives.
 # Education
-University of Connecticut | GPA: **/4.0	| May 2027  
-_Storrs, CT_  
-Bachelor of Arts in Environmental Studies & English	| Minor: Geographic Information Science
+University of Connecticut, _Storrs, CT_  
+GPA: **/4.0	| May 2027  
+**Bachelor of Arts** in Environmental Studies & English  
+_Minor: Geographic Information Science_
 
 # Work Experience
 ## UConn Department of Geography, Sustainability, Community, and Urban Studies (Storrs, CT)
