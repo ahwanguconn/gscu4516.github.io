@@ -15,12 +15,12 @@ GPA: **/4.0	| May 2027
 _Minor: Geographic Information Science_
 
 # Work Experience
-## UConn Department of Geography, Sustainability, Community, and Urban Studies (Storrs, CT)
+## UConn Department of Geography, Sustainability, Community, and Urban Studies (Remote)
 **Research Assistant  (Student Research Trainee)**  
 _January 2026 - Present_  
 - Investigate the role of **petro-pedagogy** in climate obstruction through fossil fuel industry outreach to K-12 schools across the U.S., identifying and compiling relevant news clips through web searches and media databases
 - Enter data into an Excel database to geocode and map incidents in ArcGIS Online to highlight fossil fuel corporations span of influence in educational spaces
-## Green Our Planet (Las Vegas, NV)
+## Green Our Planet (Remote)
 _[Green Our Planet]: 501(c)(3) conservation and education nonprofit based in Las Vegas, Nevada, that runs the largest standards-aligned STEM school garden and hydroponics programs in the United States._
 
 **Data & Impact Intern (Growth through Gardens Intern)**  
